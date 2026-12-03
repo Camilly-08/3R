@@ -151,3 +151,22 @@ Link do protótipo navegável:<https://www.figma.com/make/6HCueM96FumAR2IgahdYZ4
 📌 <strong>Versão 1 Diagrama de Atividades e Casos de Uso</strong><br>
 <a href="etapa1_diagramas.pdf">📥 Baixar PDF</a>
 </p>
+---
+
+\<h3>📚 Documentação Técnica e Acadêmica\</h3>
+
+\<p> \<strong>📌 Trabalho de Conclusão de Curso:\</strong>\<br> \<a href="documentos-academicos/TCC_Final_Plataforma_3R.pdf">📥 Acessar TCC Final\</a> \</p>
+
+\<p> \<strong>📌 Diagramas de Modelagem:\</strong>\<br> \<a href="documentacao-tecnica/Diagramas_Modelagem_3R.pdf">📥 MER, DER e Diagrama de Classes\</a> \</p>
+
+\<p> \<strong>📌 Avaliação de Qualidade:\</strong>\<br> \<a href="avaliacao-qualidade/">📂 Acessar documentação da avaliação de qualidade\</a> \</p>
+
+\<p> \<strong>📌 Manual de Instalação e Execução:\</strong>\<br> \<a href="manual/README.md">📖 Consultar manual\</a> \</p>
+
+---
+
+\<h3>⚙️ Download e Execução do Sistema\</h3>
+
+\<p align="justify"> Para obter o projeto, acesse o repositório, clique no botão \<strong>Code\</strong> e selecione \<strong>Download ZIP\</strong>. As instruções de instalação, configuração do ambiente e execução local estão disponíveis no \<a href="manual/README.md">Manual de Instalação e Execução\</a>. \</p>
+
+\<p align="justify"> \<strong>Observação:\</strong> A plataforma foi desenvolvida para execução em ambiente local, utilizando WampServer e banco de dados MySQL. \</p>
