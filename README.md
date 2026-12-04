@@ -169,4 +169,4 @@ Link do protótipo navegável:<https://www.figma.com/make/6HCueM96FumAR2IgahdYZ4
 
 <p align="justify"> Para obter o projeto, acesse o repositório, clique no botão <strong>Code</strong> e selecione <strong>Download ZIP</strong>. As instruções de instalação, configuração do ambiente e execução local estão disponíveis no <a href="manual/README.md">Manual de Instalação e Execução</a>. </p>
 
-\<p align="justify"> \<strong>Observação:\</strong> A plataforma foi desenvolvida para execução em ambiente local, utilizando WampServer e banco de dados MySQL. \</p>
+<p align="justify"> <strong>Observação:</strong> A plataforma foi desenvolvida para execução em ambiente local, utilizando WampServer e banco de dados MySQL. </p>
