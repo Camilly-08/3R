@@ -155,7 +155,7 @@ Link do protótipo navegável:<https://www.figma.com/make/6HCueM96FumAR2IgahdYZ4
 
 <h3>📚 Documentação Técnica e Acadêmica</h3>
 
-<p> <strong>📌 Trabalho de Conclusão de Curso:</strong><br> <a href="documentos-academicos/TCC_Final_Plataforma_3R.pdf">📥 Acessar TCC Final</a> </p>
+<p> <strong>📌 Trabalho de Conclusão de Curso:</strong><br> <a href="documentos-academicos/TCC 3R.docx.pdf">📥 Acessar TCC Final</a> </p>
 
 <p> <strong>📌 Diagramas de Modelagem:</strong><br> <a href="documentacao-tecnica/Diagramas_Modelagem_3R.pdf">📥 MER, DER e Diagrama de Classes</a> </p>
 
